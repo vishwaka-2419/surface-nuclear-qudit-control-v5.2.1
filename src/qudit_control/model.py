@@ -36,6 +36,9 @@ class Parameters:
     tip_angle: float = 5.0
     eta: float = 0.0
     efg_tilt: float = 0.0
+    # Fraction of the tip field that acts on the nucleus as a real (dipolar) magnetic field.
+    # 0 (default, all archived results): exchange-like tip field acting on the electron only.
+    tip_nuclear: float = 0.0
 
 
 def hamiltonian(B: float, p: Parameters):
@@ -52,6 +55,8 @@ def hamiltonian(B: float, p: Parameters):
     q=p.kappa/(4*p.I*(2*p.I-1))*(3*zp@zp-p.I*(p.I+1)*idd+p.eta*(xp@xp-iy@iy))
     H=MU_B*(p.g_z*(B+p.B_tip*np.cos(phi))*S[2]+p.g_t*p.B_tip*np.sin(phi)*S[0])
     H=H+p.gamma*B*N[2]+p.A_z*S[2]@N[2]+p.A_t*(S[0]@N[0]+S[1]@N[1])+np.kron(i2,q)
+    if p.tip_nuclear:
+        H=H+p.gamma*p.tip_nuclear*p.B_tip*(np.cos(phi)*N[2]+np.sin(phi)*N[0])
     return H, S, N
 
 

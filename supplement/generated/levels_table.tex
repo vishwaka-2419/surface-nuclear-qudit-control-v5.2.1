@@ -1,0 +1,16 @@
+\begin{table}[htbp]
+\centering
+\small
+\setlength{\tabcolsep}{4pt}
+\caption{Levels of validation. Each number in the paper is labelled by the most complete model in which it was computed.}\label{tab:levels}
+\begin{tabular}{lp{.47\textwidth}p{.38\textwidth}}
+\toprule
+Level & Model & Use \\
+\midrule
+L1 & Rotating-wave Hamiltonian of the eight nuclear levels of each electron state on the time grid of the optimizer ($12.5$-ns cells, cell-averaged detunings) & Pulse design; scans over many start times; corner and interior tests of the robust pulses; electron-switching and dephasing channels \\
+L2 & Adaptive integration of the real waveform, counter-rotating terms included, in the same eight levels & Independent check of every pulse; start-time tests; sequences; calibration, tip-field and transfer-function scans \\
+L3 & L2 plus the second-order term $u^2K_s$ of virtual electron transitions & Design and tests of pulses for drives that act on the electron \\
+L4 & Propagation of the complete driven 16-level Hamiltonian with exact matrix exponentials on time steps of $50$~ps ($25$~ps for drives that act on the electron; convergence checked down to $6.25$~ps); leakage counted as error & Final check of single gates and of selected start times, sequences and scan points \\
+\bottomrule
+\end{tabular}
+\end{table}

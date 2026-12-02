@@ -1,7 +1,7 @@
 """Check the public scientific package and its frozen SHA-256 manifest.
 
-This validates content and integrity, not whether a DOI has been published or
-whether the author has chosen a public reuse licence.
+This validates content and integrity, not publication of a DOI or scientific
+correctness of every claim.
 """
 import argparse
 import hashlib
@@ -15,12 +15,24 @@ ROOT = Path(__file__).resolve().parents[1]
 def content_checks() -> dict:
     required = [
         'README.md', 'requirements-tested.txt', 'CITATION.cff',
-        'LICENSE_NOTICE.md', 'pyproject.toml',
-        'manuscript/generated/numbers.tex',
-        'supplement/generated/composable_table.tex', 'docs/AI_ASSISTANCE.md',
+        'LICENSE', 'LICENSE_DATA.md', 'LICENSE_NOTICE.md', 'pyproject.toml', 'release_metadata.json',
+        'manuscript/generated/numbers.tex', 'manuscript/generated/table_fidelities.tex',
+        'supplement/generated/composable_table.tex',
         'docs/CLAIMS_AND_LIMITATIONS.md', 'docs/REPRODUCING.md',
         'results/robust_validation_robust_N_B1.6_dual_refined.json',
         'results/source_uncertainty_intervals.csv',
+        # added in version 5.3.0
+        'results/tip_field_sensitivity.json', 'results/tip_field_scans.csv', 'results/tip_field_noise.csv',
+        'results/tip_field_angle_check.csv', 'results/tone_number_study.json', 'results/gate_duration_study.csv',
+        'results/single_tone_decomposition.json', 'results/hyperfine_drive_study.json',
+        'results/published_parameters_check.json', 'results/slow_gate_study_electron_T60.json',
+        'results/calibration_scans_L2.csv', 'results/calibration_scan_summary.json',
+        'results/transfer_function_study.csv', 'results/transfer_function_summary.json',
+        'results/relaxation_study.json', 'results/relaxation_channel.csv', 'results/error_budget.csv',
+        'provenance/environment_v530.json', 'provenance/revision_checks_v530.json',
+        'results/revision_selected_validation.json', 'results/revision_phase_sequence_check.json',
+        'results/revision_tabulated_gamma_check.json',
+        'provenance/environment_v531.json', 'provenance/revision_content_checks_v531.json',
     ]
     missing = [p for p in required if not (ROOT / p).is_file()]
     if missing:
@@ -45,8 +57,14 @@ def content_checks() -> dict:
     if not jobs:
         raise RuntimeError('No archived pulse coefficients found.')
     figures = sorted((ROOT / 'figures').glob('*.pdf'))
-    if len(figures) < 19:
-        raise RuntimeError(f'Expected at least 19 scientific figure sets; found {len(figures)}.')
+    if len(figures) < 23:
+        raise RuntimeError(f'Expected at least 23 scientific figure sets; found {len(figures)}.')
+    for k in range(1, 7):                                   # the six figures of the article also exist as EPS
+        if not list((ROOT / 'figures').glob(f'fig{k}_*.eps')):
+            raise RuntimeError(f'Missing EPS file of main figure {k}.')
+    macros = (ROOT / 'manuscript/generated/numbers.tex').read_text()
+    if 'pending' in macros:
+        raise RuntimeError('manuscript/generated/numbers.tex contains unresolved (pending) values.')
     for figure in figures:
         for suffix in ('.svg', '.png'):
             if not figure.with_suffix(suffix).is_file():

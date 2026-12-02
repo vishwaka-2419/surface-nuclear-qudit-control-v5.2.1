@@ -23,7 +23,10 @@ def full_operator(p, mechanism='nuclear'):
     if mechanism=='nuclear': return N[0]
     if mechanism=='electron': return MU_B*p.g_t/p.gamma*S[0]
     if mechanism=='magnetic': return N[0]+MU_B*p.g_t/p.gamma*S[0]
-    raise ValueError('mechanism must be nuclear, electron, or magnetic')
+    # Modulation of an off-diagonal hyperfine element, A_zx(t) S_z I_x: a transverse nuclear
+    # drive whose sign follows the electron state (2 S_z I_x = -/+ I_x in the lower/upper state).
+    if mechanism=='hyperfine': return 2*S[2]@N[0]
+    raise ValueError('mechanism must be nuclear, electron, magnetic, or hyperfine')
 
 
 def projected(B,p,mechanism='nuclear'):
@@ -47,7 +50,7 @@ def calibration_ensemble(B,p,db=.0001,dk=.002,da=.002,gain=.03):
 class ExtendedProblem(ControlProblem):
     def __init__(self,B=1.6,p=None,T=24.,amax=.05,ncoef=16,dt=.025,
                  kind='rotation',ensemble=None,frame='tracked',active=(0,1),
-                 mechanism='nuclear',beta=1000.,carrier_branches=None,carrier_offset=None):
+                 mechanism='nuclear',beta=1000.,carrier_branches=None,carrier_offset=None,tones=None):
         if frame not in ('tracked','common') or set(active)-{0,1} or not active:
             raise ValueError('Invalid frame or active branches')
         if min(T,dt,amax)<=0 or ncoef<6: raise ValueError('Invalid controls')
@@ -66,6 +69,14 @@ class ExtendedProblem(ControlProblem):
         if self.carrier_offset is not None:
             if self.carrier_offset.shape!=self.freq.shape:raise ValueError('carrier_offset must have one entry per carrier')
             self.freq=self.freq+self.carrier_offset
+        # Optional subset of the carriers (indices into the full carrier list), used to test
+        # how many tones a gate needs; all archived pulses use the full set (tones=None).
+        self.tones=None if tones is None else tuple(int(k) for k in tones)
+        if self.tones is not None:
+            if self.carrier_offset is not None:raise ValueError('tones and carrier_offset cannot be combined')
+            if not self.tones or len(set(self.tones))!=len(self.tones) or min(self.tones)<0 or max(self.tones)>=len(self.freq):
+                raise ValueError('tones must be distinct indices of the full carrier list')
+            self.freq=self.freq[list(self.tones)]
         self.J=len(self.freq);self.ij=np.triu_indices(self.d,1);self.L=len(self.ij[0])
         self.G=target(self.p.I,kind)
         Ws=common_frame_targets(E,T,self.G) if self.common_frame else np.tile(self.G,(2,1,1))
@@ -120,7 +131,7 @@ class ExtendedProblem(ControlProblem):
     def initial(self,seed=0):
         ix,_,_=spin(self.p.I)
         area=float(np.sum(self.basis)*self.dt)
-        c=np.zeros((self.K,self.J,2)); j=0
+        c=np.zeros((self.K,len(self.carrier_branches)*(self.d-1),2)); j=0
         for s in self.carrier_branches:
             for m in range(self.d-1):
                 desired=-1j*.25/area*ix[m,m+1]
@@ -129,6 +140,7 @@ class ExtendedProblem(ControlProblem):
                 if self.kind=='selective' and m!=0:a=0j
                 if self.kind=='selective' and m==0:a/=2*ix[m,m+1]
                 c[:,j,0]=a.real/self.amax;c[:,j,1]=a.imag/self.amax;j+=1
+        if self.tones is not None:c=c[:,list(self.tones),:]
         if seed:
             c+=np.random.default_rng(seed).normal(0,.10,c.shape)
         return np.clip(c,-1/np.sqrt(2),1/np.sqrt(2)).ravel()
@@ -204,6 +216,7 @@ def plain_envelope(pr):
             if pr.E[s,m]<pr.E[s,m+1]:z=z.conjugate()
             a.append(z)
     a=np.asarray(a)
+    if getattr(pr,'tones',None) is not None:a=a[list(pr.tones)]
     if np.max(np.abs(a))>pr.amax*(1+1e-12):raise ValueError('Plain pulse exceeds per-tone bound')
     return lambda t:a.copy()
 

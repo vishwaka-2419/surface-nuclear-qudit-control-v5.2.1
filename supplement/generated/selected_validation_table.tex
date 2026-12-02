@@ -1,0 +1,16 @@
+\begin{table}[htbp]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\caption{Independent recalculations of selected tone-number and duration results. The original v5.3.0 sweeps retained scalar results but not their fitted coefficients. These separate v5.3.1 calculations use the original settings and two initializations (seeds 0 and 1), selecting by the L1 design fidelity; both candidates and the selected coefficients are archived. Original scan values remain unchanged. L4 uses the complete 16-level model at 50-ps steps; the last column is the absolute fidelity change on refining 100-ps steps to 50 ps. The six-tone case omits the outer link with index 6. These checks do not certify global optimality or upgrade every original sweep point to L4.}\label{tab:revision_validation}
+\begin{tabular}{rrrrrrr}
+\toprule
+$B$ (T) & Tones & $T$ ($\mu$s) & Original L2 & Repeated L2 & Repeated L4 & $|\Delta F|$ \\
+\midrule
+1.6 & 7 & 1.5 & 99.96079\% & 99.96070\% & 99.96069\% & $3.0\times10^{-7}$ \\
+1.6 & 14 & 3 & 99.96056\% & 99.96071\% & 99.96070\% & $2.8\times10^{-7}$ \\
+1.35 & 14 & 6 & 99.93170\% & 99.93202\% & 99.93202\% & $1.1\times10^{-7}$ \\
+1.6 & 6 & 12 & 64.11681\% & 64.11706\% & 64.11705\% & $1.2\times10^{-7}$ \\
+\bottomrule
+\end{tabular}
+\end{table}
