@@ -1,0 +1,161 @@
+{
+  "config": {
+    "B": 1.6,
+    "T": 12.0,
+    "amax": 0.05,
+    "ncoef": 14,
+    "dt": 0.0125,
+    "active": [
+      0
+    ],
+    "mechanism": "electron",
+    "parameters": {
+      "I": 3.5,
+      "A_z": 130.0,
+      "A_t": 10.0,
+      "kappa": -46.3738410596,
+      "gamma": 2.3987212125997144,
+      "g_z": 0.56,
+      "g_t": 1.67,
+      "B_tip": 0.0679,
+      "tip_angle": 5.0,
+      "eta": 0.0,
+      "efg_tilt": 0.0
+    },
+    "seed": 0,
+    "maxiter": 600,
+    "robust": false
+  },
+  "status": "completed",
+  "design_model": "second_order_electron",
+  "stages": [
+    {
+      "elapsed_s": 5.007875919342041,
+      "iterations": 99,
+      "evaluations": 108,
+      "success": true,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "worst_train": 0.7778659702892302,
+      "mean_train": 0.7778659702892302,
+      "train_fidelities": [
+        0.7778659702892302
+      ],
+      "history": [
+        {
+          "evaluation": 10,
+          "loss": 0.2991565754910581,
+          "worst": 0.7008434245974405,
+          "mean": 0.7008434245974405
+        },
+        {
+          "evaluation": 20,
+          "loss": 0.22722393790101986,
+          "worst": 0.7727760624364962,
+          "mean": 0.7727760624364962
+        },
+        {
+          "evaluation": 30,
+          "loss": 0.2222776355970499,
+          "worst": 0.7777223650154987,
+          "mean": 0.7777223650154987
+        },
+        {
+          "evaluation": 40,
+          "loss": 0.22214763015384945,
+          "worst": 0.7778523704602933,
+          "mean": 0.7778523704602933
+        },
+        {
+          "evaluation": 50,
+          "loss": 0.22213444733653762,
+          "worst": 0.7778655532841295,
+          "mean": 0.7778655532841295
+        },
+        {
+          "evaluation": 60,
+          "loss": 0.22213403848013932,
+          "worst": 0.7778659621422223,
+          "mean": 0.7778659621422223
+        },
+        {
+          "evaluation": 70,
+          "loss": 0.22213403260103667,
+          "worst": 0.7778659680211172,
+          "mean": 0.7778659680211172
+        },
+        {
+          "evaluation": 80,
+          "loss": 0.22213403063682302,
+          "worst": 0.7778659699853843,
+          "mean": 0.7778659699853843
+        },
+        {
+          "evaluation": 90,
+          "loss": 0.2221340303810323,
+          "worst": 0.7778659702411939,
+          "mean": 0.7778659702411939
+        },
+        {
+          "evaluation": 100,
+          "loss": 0.2221340303358457,
+          "worst": 0.7778659702863647,
+          "mean": 0.7778659702863647
+        }
+      ],
+      "dt_us": 0.025
+    },
+    {
+      "elapsed_s": 6.800144195556641,
+      "iterations": 59,
+      "evaluations": 68,
+      "success": true,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "worst_train": 0.7778057915481994,
+      "mean_train": 0.7778057915481994,
+      "train_fidelities": [
+        0.7778057915481994
+      ],
+      "history": [
+        {
+          "evaluation": 10,
+          "loss": 0.22219457714160837,
+          "worst": 0.7778054234804792,
+          "mean": 0.7778054234804792
+        },
+        {
+          "evaluation": 20,
+          "loss": 0.2221942351772679,
+          "worst": 0.7778057654444223,
+          "mean": 0.7778057654444223
+        },
+        {
+          "evaluation": 30,
+          "loss": 0.2221942099249257,
+          "worst": 0.7778057906966208,
+          "mean": 0.7778057906966208
+        },
+        {
+          "evaluation": 40,
+          "loss": 0.22219420915369945,
+          "worst": 0.7778057914678451,
+          "mean": 0.7778057914678451
+        },
+        {
+          "evaluation": 50,
+          "loss": 0.22219420908302415,
+          "worst": 0.7778057915385166,
+          "mean": 0.7778057915385166
+        },
+        {
+          "evaluation": 60,
+          "loss": 0.222194209076871,
+          "worst": 0.7778057915446694,
+          "mean": 0.7778057915446694
+        }
+      ],
+      "dt_us": 0.0125
+    }
+  ],
+  "warm_start": "nominal_electron_B1.6_single",
+  "iterations": 158
+}

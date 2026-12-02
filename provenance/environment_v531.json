@@ -1,0 +1,21 @@
+{
+  "purpose": "Environment used for v5.3.1 independent selected recalculations, final tests, and figure/table corrections",
+  "recorded_utc": "2026-12-01T06:40:16.544828+00:00",
+  "python": "3.12.14",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "machine": "x86_64",
+  "packages": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "pandas": "2.2.3",
+    "matplotlib": "3.10.8"
+  },
+  "threads": {
+    "OPENBLAS_NUM_THREADS": 1,
+    "OMP_NUM_THREADS": 1,
+    "MKL_NUM_THREADS": 1
+  },
+  "recalculation_workers": 2,
+  "pytest_version": "9.2.0",
+  "note": "pytest installed into a scratch-only target; original numerical archive not overwritten"
+}

@@ -1,0 +1,88 @@
+{
+  "version": "5.3.1",
+  "date": "2026-12-01",
+  "tests": {
+    "command": "python -m pytest -q",
+    "passed": 76,
+    "failed": 0,
+    "elapsed_s": 7.25,
+    "warning": "One external anyio pytest-plugin deprecation warning; no test failures",
+    "log": "pytest_v531.log"
+  },
+  "selected_recalculations": {
+    "command": "python scripts/revision_validation_study.py --workers 2",
+    "cases": 4,
+    "initializations_per_case": 2,
+    "new_archives": 12,
+    "elapsed_s": 77.04150152206421,
+    "workers": 2,
+    "blas_threads_per_worker": 1,
+    "validation": "L2 and complete 16-level L4 at 100 ps and 50 ps",
+    "max_L2_difference_from_original": 3.243808979758178e-06,
+    "max_L4_step_change": 3.0416827201396046e-07,
+    "selection": "Highest L1 fidelity, with original finite budgets; not global-optimality certificates",
+    "results": "results/revision_selected_validation.json"
+  },
+  "phase_check": {
+    "command": "python scripts/phase_sequence_check.py",
+    "level": "L2",
+    "seed": 20261202,
+    "scope": "One specified two-pulse example, not ensemble statistics or a bound",
+    "target": "G squared; alternative D_s G squared D_s dagger separately for each fixed electron branch",
+    "population_metric": "Maximum total variation over computational-basis inputs and branches",
+    "results": "results/revision_phase_sequence_check.json"
+  },
+  "tabulated_gamma_check": {
+    "command": "python scripts/tabulated_gamma_study.py",
+    "new_archives": 2,
+    "elapsed_s": 13.344341039657593,
+    "gamma_MHz_per_T": 2.404753950713843,
+    "validation": "L2 and L4 at 100 ps and 50 ps, both branches for the fourteen-tone case",
+    "scope": "Two direct-nuclear 12-us nominal controls at 1.6 T; no reoptimization, no other studies replaced",
+    "coefficient_arrays_checked_identical": true,
+    "results": "results/revision_tabulated_gamma_check.json"
+  },
+  "original_scientific_files": {
+    "original_compared": 235,
+    "identical": 232,
+    "modified": [
+      "results/README.md",
+      "results/error_budget.csv",
+      "src/qudit_control/scenarios.py"
+    ],
+    "missing": []
+  },
+  "figures": {
+    "regenerated": [
+      "fig1_platform",
+      "fig2_pulses",
+      "fig4_electron_drive",
+      "fig6_electron_budget",
+      "sfig_source_uncertainty"
+    ],
+    "design": "Existing colors, plotting styles, panels and data retained except the corrected total tip-noise comparison; only necessary scientific labels and legend placement changed",
+    "visual_check": "All five regenerated PDFs rendered and inspected; overlapping annotations corrected",
+    "unchanged_figure_sets": 18
+  },
+  "tables": {
+    "command": "python scripts/build_tables.py",
+    "numerical_macros": 137,
+    "pending_numerical_values": 0,
+    "generated_supplementary_tables": 32,
+    "generated_main_tables": 1,
+    "new_table": "supplement/generated/selected_validation_table.tex"
+  },
+  "content_checks": {
+    "command": "python scripts/check_release.py --content-only",
+    "pulse_archives": 59,
+    "figure_sets": 23,
+    "all_pulses_loaded": true,
+    "all_script_syntax_checked": true
+  },
+  "limits": [
+    "The full optimization campaign was not rerun.",
+    "Original tone-number/duration scan coefficients were not recovered; selected repeats are explicitly independent.",
+    "No global carrier minimum, speed limit, arbitrary-phase correction, or complete relaxation bound is established.",
+    "No external repository or Zenodo record was published; new version DOIs remain unassigned."
+  ]
+}

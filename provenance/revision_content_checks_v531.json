@@ -1,0 +1,369 @@
+{
+  "pulses_loaded": 59,
+  "pulse_checks": [
+    {
+      "name": "composable_N_B1.03_dual",
+      "coefficients": 280,
+      "tones": 14,
+      "T_us": 12.0
+    },
+    {
+      "name": "composable_N_B1.03_dual_pass1",
+      "coefficients": 280,
+      "tones": 14,
+      "T_us": 12.0
+    },
+    {
+      "name": "composable_N_B1.35_dual",
+      "coefficients": 280,
+      "tones": 14,
+      "T_us": 12.0
+    },
+    {
+      "name": "composable_N_B1.6_dual",
+      "coefficients": 280,
+      "tones": 14,
+      "T_us": 12.0
+    },
+    {
+      "name": "composable_N_B1.6_single",
+      "coefficients": 140,
+      "tones": 7,
+      "T_us": 12.0
+    },
+    {
+      "name": "composable_N_B1.714_dual",
+      "coefficients": 280,
+      "tones": 14,
+      "T_us": 12.0
+    },
+    {
+      "name": "hyperfine_B1.6_dual",
+      "coefficients": 280,
+      "tones": 14,
+      "T_us": 12.0
+    },
+    {
+      "name": "hyperfine_B1.6_single",
+      "coefficients": 140,
+      "tones": 7,
+      "T_us": 12.0
+    },
+    {
+      "name": "nominal_N_B1.03_dual",
+      "coefficients": 280,
+      "tones": 14,
+      "T_us": 12.0
+    },
+    {
+      "name": "nominal_N_B1.35_dual",
+      "coefficients": 280,
+      "tones": 14,
+      "T_us": 12.0
+    },
+    {
+      "name": "nominal_N_B1.6_dual",
+      "coefficients": 280,
+      "tones": 14,
+      "T_us": 12.0
+    },
+    {
+      "name": "nominal_N_B1.714_dual",
+      "coefficients": 280,
+      "tones": 14,
+      "T_us": 12.0
+    },
+    {
+      "name": "nominal_electron_B1.6_dual",
+      "coefficients": 280,
+      "tones": 14,
+      "T_us": 12.0
+    },
+    {
+      "name": "nominal_electron_B1.6_single",
+      "coefficients": 140,
+      "tones": 7,
+      "T_us": 12.0
+    },
+    {
+      "name": "nominal_magnetic_B1.6_dual",
+      "coefficients": 280,
+      "tones": 14,
+      "T_us": 12.0
+    },
+    {
+      "name": "nominal_magnetic_B1.6_single",
+      "coefficients": 140,
+      "tones": 7,
+      "T_us": 12.0
+    },
+    {
+      "name": "nominal_nuclear_B1.6_single",
+      "coefficients": 140,
+      "tones": 7,
+      "T_us": 12.0
+    },
+    {
+      "name": "published_N_B1.6_dual",
+      "coefficients": 280,
+      "tones": 14,
+      "T_us": 12.0
+    },
+    {
+      "name": "published_N_B1.6_single",
+      "coefficients": 140,
+      "tones": 7,
+      "T_us": 12.0
+    },
+    {
+      "name": "refined_N_B1.6_dual",
+      "coefficients": 280,
+      "tones": 14,
+      "T_us": 12.0
+    },
+    {
+      "name": "revision_duration_N_B1.35_dual_T6",
+      "coefficients": 280,
+      "tones": 14,
+      "T_us": 6.0
+    },
+    {
+      "name": "revision_duration_N_B1.35_dual_T6_seed0",
+      "coefficients": 280,
+      "tones": 14,
+      "T_us": 6.0
+    },
+    {
+      "name": "revision_duration_N_B1.35_dual_T6_seed1",
+      "coefficients": 280,
+      "tones": 14,
+      "T_us": 6.0
+    },
+    {
+      "name": "revision_duration_N_B1.6_dual_T3",
+      "coefficients": 280,
+      "tones": 14,
+      "T_us": 3.0
+    },
+    {
+      "name": "revision_duration_N_B1.6_dual_T3_seed0",
+      "coefficients": 280,
+      "tones": 14,
+      "T_us": 3.0
+    },
+    {
+      "name": "revision_duration_N_B1.6_dual_T3_seed1",
+      "coefficients": 280,
+      "tones": 14,
+      "T_us": 3.0
+    },
+    {
+      "name": "revision_duration_N_B1.6_single_T1.5",
+      "coefficients": 140,
+      "tones": 7,
+      "T_us": 1.5
+    },
+    {
+      "name": "revision_duration_N_B1.6_single_T1.5_seed0",
+      "coefficients": 140,
+      "tones": 7,
+      "T_us": 1.5
+    },
+    {
+      "name": "revision_duration_N_B1.6_single_T1.5_seed1",
+      "coefficients": 140,
+      "tones": 7,
+      "T_us": 1.5
+    },
+    {
+      "name": "revision_tabulated_gamma_dual",
+      "coefficients": 280,
+      "tones": 14,
+      "T_us": 12.0
+    },
+    {
+      "name": "revision_tabulated_gamma_single",
+      "coefficients": 140,
+      "tones": 7,
+      "T_us": 12.0
+    },
+    {
+      "name": "revision_tones_N_B1.6_J6_missing6_T12",
+      "coefficients": 120,
+      "tones": 6,
+      "T_us": 12.0
+    },
+    {
+      "name": "revision_tones_N_B1.6_J6_missing6_T12_seed0",
+      "coefficients": 120,
+      "tones": 6,
+      "T_us": 12.0
+    },
+    {
+      "name": "revision_tones_N_B1.6_J6_missing6_T12_seed1",
+      "coefficients": 120,
+      "tones": 6,
+      "T_us": 12.0
+    },
+    {
+      "name": "robust_N_B1.6_dual_corners",
+      "coefficients": 504,
+      "tones": 14,
+      "T_us": 48.0
+    },
+    {
+      "name": "robust_N_B1.6_dual_refined",
+      "coefficients": 504,
+      "tones": 14,
+      "T_us": 48.0
+    },
+    {
+      "name": "robust_N_B1.6_dual_seed1",
+      "coefficients": 504,
+      "tones": 14,
+      "T_us": 48.0
+    },
+    {
+      "name": "robust_N_B1.6_dual_seed2",
+      "coefficients": 504,
+      "tones": 14,
+      "T_us": 48.0
+    },
+    {
+      "name": "robust_N_B1.6_dual_seed3",
+      "coefficients": 504,
+      "tones": 14,
+      "T_us": 48.0
+    },
+    {
+      "name": "robust_N_B1.6_single_seed1",
+      "coefficients": 252,
+      "tones": 7,
+      "T_us": 48.0
+    },
+    {
+      "name": "selective_N_B1.6_dual",
+      "coefficients": 336,
+      "tones": 14,
+      "T_us": 20.0
+    },
+    {
+      "name": "slow_linear_electron_T60",
+      "coefficients": 140,
+      "tones": 7,
+      "T_us": 60.0
+    },
+    {
+      "name": "slow_tracked_electron_T60",
+      "coefficients": 140,
+      "tones": 7,
+      "T_us": 60.0
+    },
+    {
+      "name": "stark_electron_B1.6_dual",
+      "coefficients": 280,
+      "tones": 14,
+      "T_us": 12.0
+    },
+    {
+      "name": "stark_electron_B1.6_single",
+      "coefficients": 140,
+      "tones": 7,
+      "T_us": 12.0
+    },
+    {
+      "name": "stark_magnetic_B1.6_dual",
+      "coefficients": 280,
+      "tones": 14,
+      "T_us": 12.0
+    },
+    {
+      "name": "stark_magnetic_B1.6_single",
+      "coefficients": 140,
+      "tones": 7,
+      "T_us": 12.0
+    },
+    {
+      "name": "synthetic_d10",
+      "coefficients": 360,
+      "tones": 18,
+      "T_us": 12.0
+    },
+    {
+      "name": "synthetic_d6",
+      "coefficients": 200,
+      "tones": 10,
+      "T_us": 12.0
+    },
+    {
+      "name": "synthetic_d8",
+      "coefficients": 280,
+      "tones": 14,
+      "T_us": 12.0
+    },
+    {
+      "name": "tracked_electron_B1.6_dual",
+      "coefficients": 280,
+      "tones": 14,
+      "T_us": 12.0
+    },
+    {
+      "name": "tracked_electron_B1.6_single",
+      "coefficients": 140,
+      "tones": 7,
+      "T_us": 12.0
+    },
+    {
+      "name": "tracked_magnetic_B1.6_dual",
+      "coefficients": 280,
+      "tones": 14,
+      "T_us": 12.0
+    },
+    {
+      "name": "tracked_magnetic_B1.6_single",
+      "coefficients": 140,
+      "tones": 7,
+      "T_us": 12.0
+    },
+    {
+      "name": "window_N_B1.03_dual",
+      "coefficients": 280,
+      "tones": 14,
+      "T_us": 12.0
+    },
+    {
+      "name": "window_N_B1.35_dual",
+      "coefficients": 280,
+      "tones": 14,
+      "T_us": 12.0
+    },
+    {
+      "name": "window_N_B1.6_dual",
+      "coefficients": 280,
+      "tones": 14,
+      "T_us": 12.0
+    },
+    {
+      "name": "window_N_B1.6_single",
+      "coefficients": 140,
+      "tones": 7,
+      "T_us": 12.0
+    },
+    {
+      "name": "window_N_B1.714_dual",
+      "coefficients": 280,
+      "tones": 14,
+      "T_us": 12.0
+    }
+  ],
+  "original_compared": 235,
+  "identical": 232,
+  "modified": [
+    "results/README.md",
+    "results/error_budget.csv",
+    "src/qudit_control/scenarios.py"
+  ],
+  "missing": [],
+  "script_syntax": "all scripts parsed successfully",
+  "gamma_sensitivity_coefficients_identical": true
+}

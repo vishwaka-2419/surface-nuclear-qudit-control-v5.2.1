@@ -1,0 +1,20 @@
+revision_duration_N_B1.6_single_T1.5 seed 0 L1 0.9999998841520021 seconds 10.73
+revision_duration_N_B1.6_single_T1.5 seed 1 L1 0.9999999521692414 seconds 21.13
+revision_duration_N_B1.6_dual_T3 seed 0 L1 0.999999118525041 seconds 21.29
+revision_duration_N_B1.6_single_T1.5 L4 0.0001 0.9996065653775178
+revision_duration_N_B1.6_single_T1.5 L4 5e-05 0.9996068695457898
+COMPLETE revision_duration_N_B1.6_single_T1.5 L2 0.9996069598717523 original 0.9996078958975754
+revision_duration_N_B1.35_dual_T6 seed 0 L1 0.999972988695587 seconds 20.11
+revision_duration_N_B1.6_dual_T3 seed 1 L1 0.9999992404421815 seconds 43.63
+revision_duration_N_B1.6_dual_T3 L4 0.0001 0.9996067327764125
+revision_duration_N_B1.6_dual_T3 L4 5e-05 0.9996070139536091
+COMPLETE revision_duration_N_B1.6_dual_T3 L2 0.999607089690337 original 0.9996056182885404
+revision_tones_N_B1.6_J6_missing6_T12 seed 0 L1 0.6411765641729512 seconds 13.41
+revision_duration_N_B1.35_dual_T6 seed 1 L1 0.9973416555011264 seconds 40.56
+revision_tones_N_B1.6_J6_missing6_T12 seed 1 L1 0.6409412946606311 seconds 16.1
+revision_duration_N_B1.35_dual_T6 L4 0.0001 0.999320127189926
+revision_tones_N_B1.6_J6_missing6_T12 L4 0.0001 0.6411704262421769
+revision_duration_N_B1.35_dual_T6 L4 5e-05 0.9993202346144737
+COMPLETE revision_duration_N_B1.35_dual_T6 L2 0.999320242852219 original 0.9993169990432392
+revision_tones_N_B1.6_J6_missing6_T12 L4 5e-05 0.6411705475741012
+COMPLETE revision_tones_N_B1.6_J6_missing6_T12 L2 0.6411705779125062 original 0.6411680576863783

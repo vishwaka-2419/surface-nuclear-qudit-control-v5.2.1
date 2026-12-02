@@ -1,0 +1,68 @@
+{
+  "date": "2026-11-30",
+  "tests": {
+    "command": "python -m pytest -q",
+    "passed": 76,
+    "failed": 0,
+    "original_tests": 63,
+    "added_tests": 13
+  },
+  "macros_of_first_submission": {
+    "count": 40,
+    "reproduced_identically": 40,
+    "different": {},
+    "no_longer_generated": []
+  },
+  "files_of_v5_2_1": {
+    "compared_folders": [
+      "results",
+      "src",
+      "tests",
+      "configs"
+    ],
+    "identical": 198,
+    "changed": [
+      "results/key_results_summary.csv",
+      "src/qudit_control/extended.py",
+      "src/qudit_control/model.py"
+    ],
+    "note": "changed files: regenerated summary CSV; model.py and extended.py gained optional arguments whose defaults reproduce v5.2.1"
+  },
+  "fresh_propagations": {
+    "script": "scripts/verify_pulse.py",
+    "results": {
+      "composable_N_B1.6_dual_t0_769.616us": {
+        "projected_real_linear": 0.9996623088017986,
+        "full_electron": 0.9996613378565868
+      },
+      "hyperfine_B1.6_dual": {
+        "projected_real_linear": 0.9999524562306082,
+        "second_order": 0.999952456213077,
+        "full_electron": 0.9999524669696815
+      },
+      "nominal_N_B1.6_dual": {
+        "projected_real_linear": 0.9999527312077972,
+        "full_electron": 0.9999527416912386,
+        "archived_full_fidelity": 0.9999527416916535,
+        "difference": -4.14890344302421e-13
+      },
+      "published_N_B1.6_dual": {
+        "projected_real_linear": 0.999952976809895,
+        "full_electron": 0.9999529831419518
+      },
+      "slow_tracked_electron_T60": {
+        "projected_real_linear": 0.9345052456454385,
+        "second_order": 0.9999997304401198,
+        "full_electron": 0.9999997047067859
+      },
+      "tracked_electron_B1.6_single": {
+        "projected_real_linear": 0.17349621060671344,
+        "second_order": 0.9999925752415071,
+        "full_electron": 0.9999707406154887,
+        "archived_full_fidelity": 0.9999707406154887,
+        "difference": 0.0
+      }
+    }
+  },
+  "release_check": "python scripts/check_release.py: see MANIFEST.sha256"
+}

@@ -1,0 +1,45 @@
+{
+  "operation": "Retuned carriers with unchanged raw envelope coefficients",
+  "source_pulse": "nominal_N_B1.6_dual",
+  "optimizer_run": false,
+  "source_coefficients_sha256": "044f6e10b5f33e01c768aaf3e6c8d87891b6fc62c3a70497268d9620483a43db",
+  "config": {
+    "B": 1.6,
+    "T": 12.0,
+    "amax": 0.05,
+    "ncoef": 14,
+    "dt": 0.0125,
+    "active": [
+      0,
+      1
+    ],
+    "carrier_branches": [
+      0,
+      1
+    ],
+    "mechanism": "nuclear",
+    "frame": "tracked",
+    "parameters": {
+      "I": 3.5,
+      "A_z": 130.0,
+      "A_t": 10.0,
+      "kappa": -46.3738410596,
+      "gamma": 2.404753950713843,
+      "g_z": 0.56,
+      "g_t": 1.67,
+      "B_tip": 0.0679,
+      "tip_angle": 5.0,
+      "eta": 0.0,
+      "efg_tilt": 0.0,
+      "tip_nuclear": 0.0
+    },
+    "seed": 0,
+    "maxiter": 0
+  },
+  "status": "completed",
+  "labels": [
+    "nominal_s0",
+    "nominal_s1"
+  ],
+  "archive_provenance": "New v5.3.1 sensitivity calculation using the tabulated 49Ti moment; same raw envelope coefficients, recomputed resonant carriers, no reoptimization."
+}
