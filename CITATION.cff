@@ -2,13 +2,12 @@ cff-version: 1.2.0
 message: "Please cite this research software and its archived version when using the code or numerical data."
 title: "Requirements for coherent control of a single-atom nuclear-spin qudit"
 type: software
-version: 5.2.1
-date-released: 2026-10-20
+version: 5.3.1
 authors:
   - family-names: Vishwakarma
     given-names: Aishwarya
     affiliation: "Department of Quantum Matter Physics, University of Geneva"
-abstract: "Optimized multitone controls, drive-induced-shift tracking, calibration tests and electron-state requirements for a 49Ti nuclear-spin qudit on MgO/Ag(100) in the full 16-level electron-nuclear model."
+abstract: "Optimized multitone controls, drive-induced-shift tracking, calibration and tip-field tolerances, and electron-state requirements for a 49Ti nuclear-spin qudit on MgO/Ag(100) in the full 16-level electron-nuclear model. Version 5.3.1 contains the corrected revision calculations; its public archive identifiers are assigned on release."
 keywords:
   - nuclear spin
   - qudit
@@ -16,3 +15,6 @@ keywords:
   - ESR-STM
   - hyperfine interaction
   - ac Stark shift
+  - tip field
+  - optimal control
+license: MIT

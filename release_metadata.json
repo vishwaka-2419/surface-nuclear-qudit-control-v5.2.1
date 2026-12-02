@@ -1,0 +1,15 @@
+{
+  "version": "5.3.1",
+  "code_doi": null,
+  "data_doi": null,
+  "repository_url": "https://github.com/vishwaka-2419/surface-nuclear-qudit-control-v5.2.1",
+  "previous_release": {
+    "version": "5.2.1",
+    "code_doi": "10.5281/zenodo.23506580",
+    "data_doi": "10.5281/zenodo.23506670"
+  },
+  "note": "Previous-release DOIs do not identify the new calculations. Assign real version DOIs and mark published only after the new records are public.",
+  "status": "unpublished",
+  "original_code_doi": "10.5281/zenodo.23506580",
+  "original_data_doi": "10.5281/zenodo.23506670"
+}
